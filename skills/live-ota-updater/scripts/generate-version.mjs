@@ -1,5 +1,9 @@
 #!/usr/bin/env node
 /**
+ * Copyright 2026 Anish Ashish Kolhe
+ * SPDX-License-Identifier: Apache-2.0
+ * Repository: https://github.com/AK1003018/auto-ota-updater
+ *
  * generate-version.mjs
  * Zero-dependency build-time version manifest & embedded metadata generator
  * for Web, PWA, and Capacitor Live OTA Auto-Updater workflows.

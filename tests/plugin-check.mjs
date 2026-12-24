@@ -1,5 +1,9 @@
 #!/usr/bin/env node
 /**
+ * Copyright 2026 Anish Ashish Kolhe
+ * SPDX-License-Identifier: Apache-2.0
+ * Repository: https://github.com/AK1003018/auto-ota-updater
+ *
  * tests/plugin-check.mjs
  * Comprehensive zero-dependency validation & functional test suite
  * for the live-ota-updater Antigravity Marketplace plugin.
@@ -137,12 +141,17 @@ async function main() {
     assert.ok(!/https?:\/\/(?!www\.w3\.org\/2000\/svg)/.test(svg), 'SVG must not reference external URLs');
   });
 
-  await test('required Marketplace docs exist', () => {
-    for (const rel of ['README.md', 'LICENSE', 'CHANGELOG.md', 'MARKETPLACE_CHECKLIST.md', '.gitignore']) {
+  await test('required Marketplace docs and Apache-2.0 NOTICE exist', () => {
+    for (const rel of ['README.md', 'LICENSE', 'NOTICE', 'CHANGELOG.md', 'MARKETPLACE_CHECKLIST.md', '.gitignore']) {
       const full = path.join(ROOT, rel);
       assert.ok(fs.existsSync(full), `Missing ${rel}`);
       assert.ok(fs.statSync(full).size > 20, `${rel} is unexpectedly small`);
     }
+    const licenseText = fs.readFileSync(path.join(ROOT, 'LICENSE'), 'utf8');
+    assert.ok(licenseText.includes('Apache License') && licenseText.includes('Version 2.0'), 'LICENSE must be Apache License 2.0');
+    assert.ok(licenseText.includes('Copyright 2026 Anish Ashish Kolhe'), 'LICENSE appendix must carry copyright notice');
+    const noticeText = fs.readFileSync(path.join(ROOT, 'NOTICE'), 'utf8');
+    assert.ok(noticeText.includes('Anish Ashish Kolhe'), 'NOTICE must carry author attribution');
   });
 
   await test('rules/AGENTS.md exists, has no frontmatter, and stays compact', () => {

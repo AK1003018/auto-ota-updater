@@ -5,6 +5,15 @@ All notable changes to the **Live OTA Updater** plugin will be documented in thi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-24
+
+### Changed
+- Upgraded license from MIT to **Apache License 2.0** (`LICENSE`) to strengthen attribution, require change notices on modified files, add patent protection, and disallow unauthorized endorsement.
+- Added standard **`NOTICE`** attribution file (`Copyright 2026 Anish Ashish Kolhe`).
+- Added SPDX + copyright + repository headers to `generate-version.mjs`, `verify-ota.mjs`, and `tests/plugin-check.mjs`.
+- Updated `MARKETPLACE_CHECKLIST.md` with verified progress and the exact official Marketplace partner intake form URL.
+- Extended `tests/plugin-check.mjs` to assert `Apache License 2.0` and `NOTICE` integrity.
+
 ## [1.0.0] - 2026-12-24
 
 ### Added

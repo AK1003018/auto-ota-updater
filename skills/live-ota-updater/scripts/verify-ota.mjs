@@ -1,5 +1,9 @@
 #!/usr/bin/env node
 /**
+ * Copyright 2026 Anish Ashish Kolhe
+ * SPDX-License-Identifier: Apache-2.0
+ * Repository: https://github.com/AK1003018/auto-ota-updater
+ *
  * verify-ota.mjs
  * Zero-dependency static & live HTTP verifier for Live OTA Auto-Updater setups.
  *

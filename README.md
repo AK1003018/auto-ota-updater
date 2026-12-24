@@ -81,8 +81,9 @@ node skills/live-ota-updater/scripts/verify-ota.mjs \
 
 When using Capacitor `server.url` to load remote web bundles inside native Android/iOS shells, review Apple App Store Guideline 2.5.2 and Google Play policies regarding remotely executed code that substantially alters app functionality. Always gate incompatible native shell changes using `minApkVersion` and ship native updates through the respective store (or verified internal distribution).
 
-## Author & License
+## Author, Attribution & License
 
 - **Author:** Anish Ashish Kolhe — [https://github.com/AK1003018](https://github.com/AK1003018)
 - **Repository:** [https://github.com/AK1003018/auto-ota-updater](https://github.com/AK1003018/auto-ota-updater)
-- **License:** [MIT](./LICENSE)
+- **License:** [Apache License 2.0](./LICENSE)
+- **Attribution Notice:** [NOTICE](./NOTICE) — copies and derivative works must preserve the `LICENSE` and `NOTICE` attribution notices and mark modified files.
