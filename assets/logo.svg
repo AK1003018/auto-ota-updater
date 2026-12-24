@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="Live OTA Updater logo">
+  <defs>
+    <linearGradient id="badge-grad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="sync-grad" x1="30" y1="28" x2="98" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% safe margin baked in (14px on each side) -->
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="url(#badge-grad)" stroke="#475569" stroke-opacity="0.55" stroke-width="2.5"/>
+  <!-- Upper clockwise OTA sync arc -->
+  <path d="M 41 64 A 23 23 0 0 1 80.5 47.8" stroke="url(#sync-grad)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 79.5 34.5 L 86 50 L 70 50.5" stroke="#38BDF8" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Lower clockwise OTA sync arc -->
+  <path d="M 87 64 A 23 23 0 0 1 47.5 80.2" stroke="url(#sync-grad)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 48.5 93.5 L 42 78 L 58 77.5" stroke="#34D399" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Live OTA pulse core -->
+  <circle cx="64" cy="64" r="10.5" fill="#10B981" fill-opacity="0.24"/>
+  <circle cx="64" cy="64" r="5.5" fill="#34D399"/>
+</svg>

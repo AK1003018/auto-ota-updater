@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "live-ota-updater",
+  "displayName": "Live OTA Updater",
+  "version": "1.0.0",
+  "description": "Design, scaffold, audit, and deploy live Over-The-Air (OTA) in-app auto-updaters for Web apps, PWAs, and Capacitor mobile APKs with cache eviction, service worker activation, responsive banners, and CDN cache-control configs.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Anish Ashish Kolhe",
+    "url": "https://github.com/AK1003018"
+  },
+  "homepage": "https://github.com/AK1003018/auto-ota-updater#readme",
+  "repository": "https://github.com/AK1003018/auto-ota-updater",
+  "suggestedPrompts": [
+    "Add a production-grade live OTA auto-updater to this React/Vite and Capacitor app",
+    "Audit my existing version.json polling, service worker SKIP_WAITING, and Capacitor config for OTA bugs",
+    "Generate no-cache and CORS headers for version.json on Firebase Hosting, Vercel, or Netlify"
+  ]
+}
